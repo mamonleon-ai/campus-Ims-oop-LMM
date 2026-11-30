@@ -12,4 +12,6 @@ class CoursePortal():
             print("Error: Deadline has passed. Submission rejected.")
         else:
             print(f"Submission accepted for {student_name}.")
-    
+
+name = CoursePortal("LMM")
+name.accept_submission("LMM")
