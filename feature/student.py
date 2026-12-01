@@ -9,7 +9,6 @@ class StudentProfile:
             print("Cannot add negative values")
         else:
             self.__total_score += points_earned
-            pass
 
     def get_current_score(self):
-             return self.__total_score
+        return self.__total_score
