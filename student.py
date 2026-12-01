@@ -1,4 +1,8 @@
 
+<<<<<<< HEAD
+=======
+
+>>>>>>> feature/student
 class StudentProfile:
     def __init__(self, student_name, student_id):
         self.student_name = student_name
