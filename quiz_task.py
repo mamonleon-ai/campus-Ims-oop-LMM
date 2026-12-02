@@ -19,4 +19,5 @@ class Quiz(AcademicTask):
     def get_details(self):
         print(
             f"[QUIZ] {self.title} - Max Points: {self.max_points} | "
-            f"Questions: {self.__total_questions}"
+            f"Questions: {self.__total_questions}
+        )
