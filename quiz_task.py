@@ -20,4 +20,3 @@ class Quiz(AcademicTask):
         print(
             f"[QUIZ] {self.title} - Max Points: {self.max_points} | "
             f"Questions: {self.__total_questions}"
-        )
