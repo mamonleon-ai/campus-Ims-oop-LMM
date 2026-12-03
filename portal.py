@@ -1,4 +1,4 @@
-class CoursePortal():
+class CoursePortal:
     def __init__(self, course_name):
         self.course_name = course_name
         self.__is_locked = False
