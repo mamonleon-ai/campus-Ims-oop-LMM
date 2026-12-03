@@ -4,7 +4,7 @@ from base_task import AcademicTask
 from student import StudentProfile
 from portal import CoursePortal
 
-if _name_ == "_main_":
+if __name__ == "__main__":
     print("--- Course Portal ---")
     portal = CoursePortal("Legendary 101")
     portal.accept_submission("Telemachus")
@@ -27,7 +27,7 @@ from quiz_task import Quiz
 from essay_task import Essay
 from auto_grader import BatchGrader
 
-if _name_ == "_main_":
+if __name__ == "__main__":
     print("=== Finals Week Simulation ===")
 
     student = StudentProfile("Alex Smith", "S99821")
