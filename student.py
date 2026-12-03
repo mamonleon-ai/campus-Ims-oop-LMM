@@ -1,14 +1,3 @@
-
-<<<<<<< HEAD
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-
->>>>>>> feature/student
-=======
->>>>>>> bdcc899014392dc3636555a48bf25ec3dfc563ee
-=======
->>>>>>> bdcc899014392dc3636555a48bf25ec3dfc563ee
 class StudentProfile:
     def __init__(self, student_name, student_id):
         self.student_name = student_name
